@@ -34,7 +34,7 @@ final class TeamController
                     'Phase 2' => $copy . 'aud-phase2.pdf',
                     'Phase 3' => $copy . 'aud-phase3.pdf',
                 ],
-                'video' => $videos[$p['student_id']] ?? '',
+                'video' => $videos[$p['student_id']] ?? 'aud-video.pdf',
             ];
         }
 
