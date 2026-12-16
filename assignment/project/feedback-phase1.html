@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Phase 1 feedback</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#222;background:#fff}
+table{border-collapse:collapse;width:100%;margin:.5rem 0 1.5rem}
+th,td{border:1px solid #ccc;padding:.4rem .5rem;text-align:left;vertical-align:top}
+th{background:#f2f2f2} td:last-child{white-space:nowrap;text-align:right}
+tr.lost td{background:#fff4f4} .why{color:#a00;font-size:.9em;margin-top:.2rem} .why ul{margin:.2rem 0 0 1.1rem;padding:0}
+.total{font-size:1.3rem;font-weight:bold} .small{color:#555;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>COMP1230 Group Project — Phase 1 feedback</h1>
+<p>Christian Paolo Leal · Team 15 · Copy checked: https://f6630641.gblearn.com/comp1230/assignments/project/<br><span class="small">Checked 2026-11-09 19:45 EST</span></p>
+<h2>Checklist (16 marks)</h2>
+<table><tr><th>#</th><th>Check</th><th>Mark</th></tr><tr class="ok"><td>1</td><td>index.php opens with status 200 and no PHP error or warning text</td><td>1 / 1</td></tr><tr class="ok"><td>2</td><td>Both sample groups are listed</td><td>1 / 1</td></tr><tr class="ok"><td>2</td><td>Each sample group shows its owner&#039;s display name</td><td>1 / 1</td></tr><tr class="lost"><td>3</td><td>Team number, section and three members, each with a full name and a student ID<div class="why">Team page: no section (CRN)</div></td><td>0 / 1</td></tr><tr class="ok"><td>3</td><td>Three Copy links in the address format of §4.6</td><td>1 / 1</td></tr><tr class="ok"><td>4</td><td>login.php shows the two test accounts</td><td>1 / 1</td></tr><tr class="ok"><td>4</td><td>Logging in as tester1 shows &quot;Logged in as Tester One&quot;</td><td>1 / 1</td></tr><tr class="ok"><td>5</td><td>A wrong password shows &quot;Username or password is incorrect.&quot; and does not log in</td><td>1 / 1</td></tr><tr class="ok"><td>6</td><td>Registering a new user logs them in</td><td>1 / 1</td></tr><tr class="ok"><td>6</td><td>Registering the same username again shows an error</td><td>1 / 1</td></tr><tr class="ok"><td>7</td><td>A group created while logged in appears on the home page</td><td>2 / 2</td></tr><tr class="ok"><td>8</td><td>After logging out, group-create.php redirects to login.php</td><td>1 / 1</td></tr><tr class="ok"><td>9</td><td>Editing a group changes it on the home page</td><td>1 / 1</td></tr><tr class="ok"><td>10</td><td>Deleting a group (POST) removes it from the home page</td><td>1 / 1</td></tr><tr class="ok"><td>11</td><td>An empty title is refused: error message, typed values kept, no group added</td><td>0.5 / 0.5</td></tr><tr class="ok"><td>11</td><td>A capacity of 11 is refused: error message, typed values kept, no group added</td><td>0.5 / 0.5</td></tr>
+<tr><th></th><th>Checklist total</th><th>15 / 16</th></tr></table>
+<h2>Code (4 marks)</h2>
+<table><tr><th>Criterion</th><th>Mark</th></tr><tr><td>Every query uses a prepared statement, with placeholders for every value. No variable is put inside an SQL string</td><td>1 / 1</td></tr><tr><td>Passwords use password_hash() and password_verify(); session_regenerate_id(true) runs on login</td><td>1 / 1</td></tr><tr><td>Every value that came from the user or the database is printed with htmlspecialchars()</td><td>1 / 1</td></tr><tr class="lost"><td>The database details appear only in db.php; the header and footer are shared, not copied into every page<div class="why">Where to look:<ul><li>6 files contain their own &lt;!DOCTYPE&gt;/&lt;html&gt; (index.php, team.php, group-create.php, login.php, group-edit.php, register.php) — header copied?</li></ul></div></td><td>0 / 1</td></tr></table>
+
+
+<h2>Phase 1 total</h2>
+<table><tr><td>Checklist + code</td><td>18 / 20</td></tr><tr><td>aud-phase1.pdf found</td><td>0</td></tr>
+<tr><th>Phase 1 mark</th><th class="total">18 / 20</th></tr></table>
+<p class="small">This page was written into your project folder by the instructor. It is behind your account's password, so only you
+and the instructor can open it. Questions about your mark go to the instructor within one week.</p>
+</body>
+</html>

@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --accent: #1d5fd1; --err-bg: #fde8e8; --err-fg: #8a1c1c; }
+body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 0; }
+header, main, footer { max-width: 62rem; margin: 0 auto; padding: 0.75rem 1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; border-bottom: 1px solid #8884; padding-bottom: 0.5rem; }
+a { color: var(--accent); }
+.inline { display: inline; margin: 0; }
+.who { margin-left: auto; font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #8886; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+.error { background: var(--err-bg); color: var(--err-fg); border: 1px solid #d99; padding: 0.5rem 0.75rem; border-radius: 4px; }
+.test-accounts { border: 1px dashed #888; padding: 0.5rem 1rem; margin-bottom: 1rem; border-radius: 4px; }
+input[type=text], input[type=password], input[type=number], input[type=datetime-local], textarea { width: 100%; max-width: 28rem; padding: 0.35rem; box-sizing: border-box; }
+footer { color: #777; font-size: 0.9rem; }
